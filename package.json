@@ -1,0 +1,19 @@
+{
+  "name": "rhythm-work-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "make-sounds": "python3 tools/make-sounds.py"
+  },
+  "dependencies": {
+    "@fontsource/fredoka-one": "^5.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
