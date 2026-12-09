@@ -4,6 +4,10 @@
 
 A browser rhythm game created for Cornell's MUSIC 2701 concert. It is a web port of **RHYTHM WORK**, a rhythm game I originally built in Roblox Studio. Players keep time with a single cumbia track across six construction-themed stages (Nail It, Paint Punch, Measure Up, Brick by Brick, Saw It and Raise the Roof), on Easy, Medium or Hard difficulty.
 
+[![Watch the Rhythm Builder gameplay video](https://img.youtube.com/vi/DF-tT4tm9eg/maxresdefault.jpg)](https://www.youtube.com/watch?v=DF-tT4tm9eg)
+
+*Click the image to watch the gameplay video on YouTube.*
+
 ## Controls
 
 - **Space, Enter, mouse click or tap:** the action button
